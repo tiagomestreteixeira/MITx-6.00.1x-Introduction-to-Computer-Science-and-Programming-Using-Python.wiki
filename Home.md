@@ -2,7 +2,7 @@
 
 This course is available through the [Edx](http://www.edx.org) Platform, given by the [Professor Eric Grimson](https://en.wikipedia.org/wiki/Eric_Grimson) from [MITx](https://www.edx.org/school/mitx)
 
-**Week 1**
+[**Week 1**](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/projects/1)
  - [Problem Set 1](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/issues/1)
 
 **Week 2**
