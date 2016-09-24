@@ -4,3 +4,7 @@ This course is available through the [Edx](http://www.edx.org) Platform, given b
 
 **Week 1**
  - [Problem Set 1](https://github.com/tiagomestreteixeira/HKUSTx-COMP107x-Introduction-to-Mobile-Application-Development-using-Android/issues/2)
+
+**Week 2**
+ - [Exercise: guess my number](https://github.com/tiagomestreteixeira/HKUSTx-COMP107x-Introduction-to-Mobile-Application-Development-using-Android/issues/2)
+ - [Problem Set 2](https://github.com/tiagomestreteixeira/HKUSTx-COMP107x-Introduction-to-Mobile-Application-Development-using-Android/issues/2)
