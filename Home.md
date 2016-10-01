@@ -9,6 +9,6 @@ This course is available through the [Edx](http://www.edx.org) Platform, given b
  - [Exercises](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/issues/5)
  - [Problem Set 2](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/issues/7)
 
-[**Week 3**](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/projects/15)
+[**Week 3**](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/projects/3)
  - [Exercises](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/issues/5)
- - [Problem Set 3](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/issues/7)
+ - [Problem Set 3](https://github.com/tiagomestreteixeira/MITx-6.00.1x-Introduction-to-Computer-Science-and-Programming-Using-Python/issues/14)
